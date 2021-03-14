@@ -1,0 +1,5 @@
+Polyphony keeps time using a metronome function. Time is divided into measures, units, and subunits. A number of subunits make up a unit, and a number of units make up a measure. Until a set amount of time is up (or until the program is stopped if the limit is nil), the metronome will continuously loop through a timekeeping function. Every loop, the program will cue a measure, its units, and their subunits.
+
+<img src="https://raw.githubusercontent.com/dolphinOfDelphi/20210303-polyphony/05a630c05c2d25fbdc601238e41ea8ae59b558c4/diagrams/20210305-diagrams-time.svg" alt="Comparison of a measure to its units and their subunits." width="800">
+
+The metronome file contains functions to conclude the piece when a set amount of time has elapsed. The file also contains a function for waiting a number of units. This waiting function is quantised to a unit, meaning that rather than waiting exactly 1 unit for example, the program will instead wait until the next unit is arrived at. This ensures that times are aligned with units rather than subunits, which allows for coordinating micro-tasks without affecting the ultimate flow of the program.

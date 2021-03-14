@@ -1,10 +1,10 @@
-Composition refers to the stage of making music where musical ideas are arranged with respect to rules of musical space. Two types of composition exist: arrangement places supplied musical ideas (called hypotheses), whereas improvisation creates musical ideas that fit an appropriate space. The product of composition is a _synthesis_, comprising musical ideas (i.e. hypotheses, which are motifs) coupled with a space-domain position, ready for performance.
+Composition refers to the stage of making music where musical ideas are arranged with respect to rules of musical space. Two types of composition exist: _arrangement_ places supplied musical ideas (called _hypotheses_), whereas _improvisation_ creates musical ideas that fit an appropriate space. The product of composition is a _synthesis_, comprising musical ideas (i.e. hypotheses, which are motifs) coupled with a space-domain position, ready for performance.
 
 <img src="https://raw.githubusercontent.com/dolphinOfDelphi/20210303-polyphony/05a630c05c2d25fbdc601238e41ea8ae59b558c4/diagrams/20210305-diagrams-synthesis.svg" alt="An example of a synthesis." width="800">
 
 Both arrangement and improvisation use slightly different interpretations of the same rules defining musical space relationships. These rules are frequency spacing, consonance/dissonance, chord membership, and independence.
 
-When a space change occurs due to a key modulation or a chord progression, syntheses are re-synthesised in order to maintain their relationships within the new space.
+When a space change occurs due to a key modulation or a chord progression, syntheses are recomposed in order to maintain their relationships within the new space.
 
 ## Frequency spacing
 

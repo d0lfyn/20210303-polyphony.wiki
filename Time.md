@@ -1,0 +1,1 @@
+In Polyphony, time is kept by a metronome. Using regular measures and units, it is possible to assemble Euclidean rhythms of units. Euclidean rhythms are the basis for motifs when ideating, as well as for composite rhythms when performing articulated voices.

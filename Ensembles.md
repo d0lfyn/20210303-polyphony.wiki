@@ -1,27 +1,32 @@
-Ensembles are collections of instruments with which music is performed. Ensembles are mapped to MIDI ports with one channel per instrument. An ensemble may contain as many instruments as is desired. The program will automatically accommodate each instrument with its own voice.
+Ensembles are collections of instruments with which music is performed. Ensembles can be used to arrange Sonic Pi synths as well as MIDI instruments. An ensemble may contain as many instruments as is desired. The program automatically accommodates each instrument with its own voice.
 
 ## Instruments
 
-In reality, music is performed on instruments that produce musical phenomena when played. Polyphony does not actually play any instruments or produce any sound on its own, but it does contain the functionality needed to send MIDI signals to endpoints which can interpret the signals and produce musical phenomena (primarily sounds). The transmission of musical signals is what is meant by "performance" in the context of this program.
+Music is played on instruments. Polyphony plays music on Sonic Pi's built-in synths by default, but it can also send MIDI signals.
 
-To produce signals that can be properly interpreted and played back as intended, an abstraction is required on the side of the program to reflect on the playing techniques and limitations of the instruments at the endpoint. Each instrument in Polyphony is therefore a data structure containing the following information:
+Abstractions are required on the side of the program to reflect on the playing techniques and limitations of each instrument. For instance, MIDI instruments are parametrised by a data structure containing the following information:
 
 - short-length articulation keyswitches
 - medium-length articulation keyswitches
 - long-length articulation keyswitches
 - legato articulation keyswitches
 - continuous control numbers
-- playing ranges
+- playing range
 
-With these values, Polyphony is able to properly use an instrument at the endpoint.
+Sonic Pi synths on the other hand are parametrised by a data structure containing the following:
+
+- synth
+- playing range
+
+With these data structures, Polyphony is able to properly use instruments.
 
 ## Use
 
 To create instruments, it's easier to simply copy one of the existing instruments and use it as a template. The following arrays can be left empty:
 
-- all articulations
-- continuous control numbers
+- all MIDI articulations
+- MIDI continuous control numbers
 
-Only the playing range is required.
+Only the Sonic Pi synth and playing range are required.
 
-Once instruments have been defined, they can be put into ensembles for use. Again, it is easier to simply copy an existing ensemble and use it as a template. Any number of instruments can be put into an ensemble, and Polyphony will accommodate them with their own voices. Voices are mapped sequentially to MIDI channels on the ports defined, starting at channel 1 of the first port, and filling up to the last channel of the last port.
+Once instruments have been defined, they can be put into ensembles for use. Again, it is easier to simply copy an existing ensemble and use it as a template. Any number of instruments can be put into an ensemble, and Polyphony will accommodate them with their own voices. Voices are mapped sequentially to MIDI channels on the ports defined, starting at channel 1 of the first port, and filling up to the last channel of the last port. Sonic Pi synths should be placed after MIDI instruments, so that channels align as expected.

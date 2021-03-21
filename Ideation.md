@@ -1,6 +1,6 @@
 Ideation refers to the first stage of making music, where relationships of abstract space and time are musically notated. The ideas employed in Polyphony are _motifs_ made up of _chronomorphs_.
 
-<img src="https://raw.githubusercontent.com/dolphinOfDelphi/20210303-polyphony/05a630c05c2d25fbdc601238e41ea8ae59b558c4/diagrams/20210305-diagrams-motif.svg" alt="A motif whose chronomorphs are [0, 3], [-1, 2], [1, 3]." width="800">
+<img src="https://raw.githubusercontent.com/dolphinOfDelphi/20210303-polyphony/05a630c05c2d25fbdc601238e41ea8ae59b558c4/diagrams/20210305-diagrams-motif.svg" alt="A motif whose chronomorphs are [0, 3], [-1, 2], [1, 3]." width="500">
 
 ## Chronomorphs
 

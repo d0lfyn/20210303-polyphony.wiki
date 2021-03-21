@@ -13,7 +13,7 @@ maintainVoices  | Coordinates voices and their operations from ideation through 
 
 The relationship of these live loops can be seen in the following diagram:
 
-<img src="https://raw.githubusercontent.com/dolphinOfDelphi/20210303-polyphony/05a630c05c2d25fbdc601238e41ea8ae59b558c4/diagrams/20210305-diagrams-named-threads.svg" alt="Diagram of major threads in Polyphony." width="500">
+<img src="https://raw.githubusercontent.com/dolphinOfDelphi/20210303-polyphony/05a630c05c2d25fbdc601238e41ea8ae59b558c4/diagrams/20210305-diagrams-named-threads.svg" alt="Diagram of major threads in Polyphony." width="650">
 
 Arrows point from parent threads to child threads unless indicated otherwise. Dotted arrows point from threads to threads to which they are synced. In this case, these dotted arrows show which threads depend on time.
 

@@ -6,7 +6,7 @@ In parallel with the transmission of MIDI signals for pitches is the transmissio
 
 ## Voices
 
-Voices are an abstraction of musical agents. Each instrument in the ensemble set for a performance mode is mapped to a voice, which performs on a MIDI channel. Voices are prepared with musical material (i.e. a synthesis), generated (i.e. allocated a thread) if said material is available, and finally perform when their time arrives.
+Voices are an abstraction of musical agents. Each instrument in the ensemble set for a performance mode is mapped to a voice, which performs on either a Sonic Pi synth or a MIDI channel. Voices are prepared with musical material (i.e. a synthesis), generated (i.e. allocated a thread) if said material is available, and finally perform when their time arrives.
 
 ## Articulated Voices
 
